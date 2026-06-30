@@ -1,0 +1,157 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+
+    background:#f6f0e6;
+    font-family:Georgia, serif;
+
+}
+
+.scene{
+
+    width:100%;
+    height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    position:relative;
+
+}
+
+/* KOPERTA */
+
+.envelope {
+    width: 260px;
+    cursor: pointer;
+    transition: all .6s ease;
+    position: relative;
+    z-index: 2;
+}
+
+.envelope:hover{
+
+    transform:scale(1.05);
+
+}
+
+.envelope.boom{
+
+    transform:scale(2);
+
+    opacity:0;
+
+}
+
+/* ZAPROSZENIE */
+
+.invitation {
+    position: absolute;
+    opacity: 0;
+    transition: .6s ease;
+    text-align: center;
+
+    z-index: 1;
+    pointer-events: none;
+}
+
+.invitation.show {
+    opacity: 1;
+    pointer-events: auto;
+    z-index: 3;
+}
+
+/* OBRAZEK ZAPROSZENIA */
+
+.invitationImage{
+
+    width:420px;
+    display:block;
+    border-radius:16px;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.18);
+
+}
+
+/* PYTANIE */
+
+.question{
+
+    margin-top:25px;
+
+    font-size:28px;
+
+    color:royalblue;
+
+}
+
+/* PRZYCISKI */
+
+.buttons{
+
+    margin-top:20px;
+
+}
+
+.btn{
+
+    padding:12px 28px;
+
+    margin:0 10px;
+
+    border:none;
+
+    border-radius:999px;
+
+    cursor:pointer;
+
+    font-size:18px;
+
+    background:#dfe8ff;
+
+    color:royalblue;
+
+    transition:.25s;
+
+}
+
+.btn:hover{
+
+    transform:translateY(-2px);
+
+}
+
+.royal{
+
+    background:royalblue;
+
+    color:white;
+
+}
+
+/* POTWIERDZENIE */
+
+.confirm{
+
+    margin-top:18px;
+
+    color:royalblue;
+
+    opacity:0;
+
+    transition:.4s;
+
+    font-size:20px;
+
+}
+
+.confirm.show{
+
+    opacity:1;
+
+}
